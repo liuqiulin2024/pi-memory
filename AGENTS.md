@@ -40,8 +40,20 @@
 
 ---
 
+## 记忆同步（重要）
+
+- 本文件真实位置：`~/dotfiles/AGENTS.md`，`~/.pi/agent/AGENTS.md` 是它的软链接
+- 远程仓库：`https://github.com/liuqiulin2024/pi-memory`（私有），git 凭据由 gh 管理
+- **每次更新记忆后必须同步**：
+  ```bash
+  cd ~/dotfiles && git add AGENTS.md && git commit -m "update memory" && git push
+  ```
+- 另一端（电脑）拉取：`cd ~/dotfiles && git pull`
+- 电脑端也装 gh 并 `gh auth login` 后即可推送（电脑有浏览器，网页登录流程正常）
+
 ## 记忆维护约定
 
 1. 每次解决一个有复用价值的问题后，把**结论**（不是过程）追加到上方对应小节。
 2. 若遇到新的坑 / 配置变更 / 新项目，主动新增条目并注明日期。
 3. 保持这个文件简洁——只记"下次会用到"的结论，不记一次性细节。
+4. 改完记忆后，执行上面的同步命令推到 GitHub。
